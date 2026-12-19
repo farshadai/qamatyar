@@ -98,6 +98,8 @@
   #toast.on{opacity:1;transform:translate(-50%,0)}
   #zoom{position:fixed;inset:0;background:rgba(4,8,11,.93);display:flex;align-items:center;justify-content:center;z-index:90;padding:16px}
   #zoom img{max-width:100%;max-height:100%;border-radius:14px;background:#fff}
+  /* واحد display در CSS اتیوبت hidden را باطل می‌کند؛ این قاعده برش می‌گرداند */
+  #zoom[hidden], #installCard[hidden], [hidden]{display:none !important}
   .streak{font-size:12px;color:var(--dim);text-align:center;margin-bottom:8px}
 </style>
 </head>
