@@ -1,6 +1,6 @@
 /* Service worker: cache-first so the timer works offline.
    Bump CACHE when the app files change. */
-var CACHE = "qamatyar-v2";
+var CACHE = "qamatyar-v3";
 var ASSETS = [
   "./",
   "./index.html",
